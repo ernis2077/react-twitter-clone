@@ -14,6 +14,10 @@
 
 ![Страница твита](docs/screenshots/tweet.png)
 
+### Профиль
+
+![Профиль](docs/screenshots/profile.png)
+
 ### Новый твит
 
 ![Новый твит](docs/screenshots/new-tweet.png)
