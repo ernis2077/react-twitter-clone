@@ -46,7 +46,7 @@ export const UserPage: React.FC<RouteComponentProps<{ id: string }>> = ({ match 
         <BackButton />
 
         <div>
-          <Typography variant="h6">Archakov Dennis</Typography>
+          <Typography variant="h6">{userData?.fullname}</Typography>
           <Typography variant="caption" display="block" gutterBottom>
             {tweets.length} твита
           </Typography>
@@ -68,22 +68,16 @@ export const UserPage: React.FC<RouteComponentProps<{ id: string }>> = ({ match 
           <span className="user__info-username">@{userData?.username}</span>
         )}
 
-        <p className="user__info-description">
-          Frontend Developer / UI Designer / JavaScript Красное сердце ReactJS ⚛ React Native,
-          NodeJS
-        </p>
+        {userData?.about && <p className="user__info-description">{userData.about}</p>}
         <ul className="user__info-details">
-          <li>Nazran, Ingushetia</li>
-          <li>
-            <a className="link" href="https://archakov.im">
-              archakov.im
-            </a>
-          </li>
-          <li>
-            <br />
-          </li>
-          <li>Дата рождения: 24 октября 1995 г.</li>
-          <li>Регистрация: ноябрь 2016 г.</li>
+          {userData?.location && <li>{userData.location}</li>}
+          {userData?.website && /^https?:\/\//i.test(userData.website) && (
+            <li>
+              <a className="link" href={userData.website} target="_blank" rel="noopener noreferrer">
+                {userData.website.replace(/^https?:\/\//i, '')}
+              </a>
+            </li>
+          )}
         </ul>
       </div>
       <Tabs value={activeTab} indicatorColor="primary" textColor="primary" onChange={handleChange}>
