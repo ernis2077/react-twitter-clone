@@ -1,3 +1,31 @@
+# React Twitter Clone
+
+Клон Твиттера на React, TypeScript, Redux-Saga и Material-UI: регистрация и вход, лента, публикация твитов с картинками, страница твита и профиль.
+
+## Скриншоты
+
+Сняты на тестовых данных.
+
+### Лента
+
+![Лента](docs/screenshots/home.png)
+
+### Страница твита
+
+![Страница твита](docs/screenshots/tweet.png)
+
+### Новый твит
+
+![Новый твит](docs/screenshots/new-tweet.png)
+
+### Вход и регистрация
+
+![Вход](docs/screenshots/sign-in.png)
+
+![Регистрация](docs/screenshots/sign-up.png)
+
+## Запуск
+
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 ## Available Scripts
